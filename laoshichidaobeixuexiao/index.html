@@ -1,0 +1,868 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>老师迟到被学校公屏字幕提前预判_校园公屏字幕播报系统_智慧校园信息发布屏</title>
+<meta name="description" content="屏语智校专注校园公屏字幕系统，提供老师迟到预警、电子班牌播报与校园信息发布屏方案，稳定可靠，支持课表联动与紧急通知。">
+<meta name="keywords" content="老师迟到被学校公屏字幕提前预判,校园公屏字幕,电子班牌,校园信息发布屏,校园播报系统">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="屏语智校｜老师迟到被学校公屏字幕提前预判的校园播报系统">
+<meta property="og:description" content="把课表、考勤、门禁与公屏字幕打通，让老师迟到预警、课堂提醒、紧急通知在秒级同步到每一块屏幕。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6f78;
+  --brand-deep:#134b52;
+  --brand-soft:#e3f1f2;
+  --accent:#e8833a;
+  --accent-soft:#fdf0e6;
+  --ink:#1b2a2d;
+  --ink-2:#3d5559;
+  --ink-3:#6c8488;
+  --line:#d5e3e4;
+  --bg:#f6fafa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(19,75,82,.10);
+  --shadow-lg:0 14px 40px rgba(19,75,82,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* 顶部公告条 */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-deep),var(--brand));
+  color:#e9f6f7;font-size:.82rem;padding:.5rem 0;
+}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;justify-content:space-between;align-items:center}
+.topbar strong{color:#fff;font-weight:600}
+
+/* 头部 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-row{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-deep);letter-spacing:.02em;white-space:nowrap}
+.logo-dot{width:1.55rem;height:1.55rem;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:800}
+nav.main{margin-left:auto}
+nav.main ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+nav.main a{display:block;padding:.45rem .7rem;border-radius:9px;color:var(--ink-2);font-size:.93rem;font-weight:500;transition:background .2s,color .2s}
+nav.main a:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.62rem 1.15rem;border-radius:999px;border:0;cursor:pointer;
+  font-size:.92rem;font-weight:600;font-family:inherit;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(31,111,120,.28)}
+.btn-primary:hover{background:var(--brand-deep);transform:translateY(-1px);color:#fff}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-deep)}
+.btn-ghost:hover{background:#cfe7e9;color:var(--brand-deep)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#d2712a;color:#fff}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);color:var(--brand-deep);
+  border:0;border-radius:10px;padding:.55rem .8rem;font-size:1rem;cursor:pointer;font-weight:700;
+}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1200px 520px at 82% -10%,#d8eef0 0%,rgba(216,238,240,0) 62%),var(--bg);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;margin:.4rem 0 1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--brand);background:linear-gradient(180deg,transparent 62%,#cbe8ea 62%);padding:0 .12em}
+.pill{display:inline-block;background:var(--accent-soft);color:#a95311;border:1px solid #f2d5bd;border-radius:999px;padding:.28rem .85rem;font-size:.8rem;font-weight:600}
+.lede{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.5rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;max-width:520px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.85rem 1rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.stat span{font-size:.78rem;color:var(--ink-3)}
+.hero-card{
+  position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow-lg);
+  border:1px solid var(--line);background:#0e2a2e;
+}
+.hero-card img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.screen-overlay{
+  position:absolute;inset:auto 0 0 0;
+  background:linear-gradient(180deg,rgba(14,42,46,0),rgba(14,42,46,.88));
+  padding:1rem 1.1rem 1.05rem;color:#eaf7f8;
+}
+.screen-tag{display:inline-block;background:#ffb066;color:#4a2405;font-size:.72rem;font-weight:800;border-radius:6px;padding:.1rem .5rem;letter-spacing:.05em}
+.screen-text{font-size:1.02rem;font-weight:700;margin-top:.5rem;letter-spacing:.02em}
+.screen-sub{font-size:.78rem;color:#b7d6d9}
+.blink{display:inline-block;width:.55em;height:1em;background:#ffb066;vertical-align:-.14em;margin-left:.25em;animation:blink 1.1s steps(2,end) infinite}
+@keyframes blink{50%{opacity:0}}
+
+/* 通用 section */
+section{padding:3.4rem 0}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head h2{font-size:clamp(1.3rem,2.4vw,1.85rem);margin:.3rem 0 .6rem;line-height:1.4}
+.sec-head p{color:var(--ink-2);margin:0}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.16em;color:var(--accent);text-transform:uppercase}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* 流程 */
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.flow-item{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;position:relative;transition:transform .2s,box-shadow .2s,border-color .2s}
+.flow-item:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#b6dadd}
+.flow-num{font-size:.75rem;font-weight:800;color:#fff;background:var(--brand);width:1.7rem;height:1.7rem;display:grid;place-items:center;border-radius:8px;margin-bottom:.7rem}
+.flow-item h3{font-size:1rem;margin:.2rem 0 .45rem}
+.flow-item p{font-size:.88rem;color:var(--ink-2);margin:0}
+
+/* 功能卡片 + 筛选 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.38rem .95rem;font-size:.85rem;font-weight:600;cursor:pointer;font-family:inherit;
+  transition:.18s;
+}
+.tag:hover{border-color:var(--brand);color:var(--brand-deep)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .3rem .28rem .9rem}
+.search-box input{border:0;outline:0;font-size:.88rem;font-family:inherit;padding:.28rem 0;width:11rem;color:var(--ink);background:transparent}
+.search-box button{border:0;background:var(--brand-soft);color:var(--brand-deep);border-radius:999px;padding:.34rem .8rem;font-size:.82rem;font-weight:700;cursor:pointer;font-family:inherit}
+.search-box button:hover{background:#cfe7e9}
+.empty{color:var(--ink-3);font-size:.9rem;padding:.8rem 0}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.45}
+.card-body p{margin:0;font-size:.87rem;color:var(--ink-2);flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:.35rem}
+.chip{font-size:.72rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:6px;padding:.12rem .5rem;font-weight:600}
+.card-foot{display:flex;align-items:center;gap:.55rem;border-top:1px dashed var(--line);padding-top:.75rem;margin-top:.2rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.32rem;background:#fff;border:1px solid var(--line);
+  color:var(--ink-2);border-radius:999px;padding:.3rem .72rem;font-size:.8rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:.18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.icon-btn.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.saved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* 时间线/资讯 */
+.news-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:1.6rem}
+.timeline{list-style:none;margin:0;padding:0;position:relative}
+.timeline::before{content:"";position:absolute;left:.52rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.timeline li{position:relative;padding:0 0 1.25rem 1.9rem}
+.timeline li::before{content:"";position:absolute;left:0;top:.5rem;width:.7rem;height:.7rem;border-radius:50%;background:var(--brand);border:2px solid #fff;box-shadow:0 0 0 2px #cfe7e9}
+.timeline time{font-size:.76rem;color:var(--accent);font-weight:800;letter-spacing:.04em}
+.timeline h3{font-size:.98rem;margin:.15rem 0 .3rem}
+.timeline p{font-size:.87rem;color:var(--ink-2);margin:0}
+.aside-card{background:linear-gradient(160deg,#123e44,#1f6f78);color:#e8f5f6;border-radius:18px;padding:1.5rem;box-shadow:var(--shadow-lg)}
+.aside-card h3{margin:.2rem 0 .7rem;font-size:1.1rem;color:#fff}
+.aside-card p{font-size:.88rem;color:#c6e2e4;margin:0 0 1rem}
+.aside-list{list-style:none;padding:0;margin:0 0 1.2rem}
+.aside-list li{display:flex;justify-content:space-between;gap:.6rem;padding:.5rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.86rem}
+.aside-list li span:last-child{color:#ffb066;font-weight:700}
+.aside-card .btn{width:100%}
+
+/* 口碑 */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--radius);padding:1.2rem 1.2rem 1.1rem}
+.quote p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+.quote footer{font-size:.8rem;color:var(--ink-3);display:flex;align-items:center;gap:.5rem}
+.avatar{width:2rem;height:2rem;border-radius:50%;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-weight:800;font-size:.8rem}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem;max-width:860px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.05rem;transition:border-color .2s}
+details[open]{border-color:#a9d3d6;box-shadow:var(--shadow)}
+summary{cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;line-height:1}
+details[open] summary::after{content:"−"}
+details p{font-size:.88rem;color:var(--ink-2);margin:.7rem 0 0}
+
+/* CTA */
+.cta{background:linear-gradient(120deg,#123e44,#1f6f78 60%,#2b8a92);color:#eaf7f8;border-radius:22px;padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;box-shadow:var(--shadow-lg)}
+.cta h2{margin:.2rem 0 .6rem;color:#fff;font-size:clamp(1.25rem,2.2vw,1.7rem)}
+.cta p{color:#c9e4e6;margin:0;font-size:.94rem}
+.cta-form{display:flex;flex-direction:column;gap:.6rem}
+.cta-form input{width:100%;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);color:#fff;border-radius:10px;padding:.7rem .9rem;font-size:.9rem;font-family:inherit;outline:0}
+.cta-form input::placeholder{color:#a9cdd0}
+.cta-form input:focus{border-color:#ffb066;background:rgba(255,255,255,.16)}
+.form-msg{font-size:.8rem;color:#ffd9b3;min-height:1.2em;margin:0}
+
+/* 页脚 */
+footer.site{background:#0f3439;color:#a9c8cb;padding:3rem 0 1.6rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+footer.site h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+footer.site a{color:#a9c8cb;font-size:.86rem}
+footer.site a:hover{color:#ffb066}
+.foot-brand p{font-size:.86rem;margin:.6rem 0 0;max-width:32em}
+.foot-brand .logo{color:#fff}
+.foot-brand .logo-dot{background:linear-gradient(135deg,#4fb3bb,#e8833a)}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2.2rem;padding-top:1.1rem;display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;justify-content:space-between;font-size:.8rem}
+
+/* 浮动 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow-lg);
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s,transform .2s;
+}
+.to-top.show{opacity:1;visibility:visible}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-deep)}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#122f33;color:#eaf7f8;padding:.7rem 1.2rem;border-radius:999px;font-size:.86rem;
+  box-shadow:var(--shadow-lg);opacity:0;visibility:hidden;transition:.28s;z-index:70;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .flow{grid-template-columns:repeat(2,1fr)}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .news-grid{grid-template-columns:1fr}
+  .quotes{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.7rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main ul{gap:0}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.15rem}
+  nav.main a{padding:.65rem .8rem;font-size:.95rem}
+  .hero{padding:2.2rem 0 2rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .flow{grid-template-columns:1fr}
+  .cards{grid-template-columns:1fr}
+  section{padding:2.6rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1 1 auto}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>校园公屏字幕系统 · 课表与考勤联动 · <strong>老师迟到被学校公屏字幕提前预判</strong>实践方案</span>
+    <span>服务热线 400-826-1170 ｜ 2026年12月在线</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap nav-row">
+    <a class="logo" href="#top" aria-label="屏语智校首页">
+      <span class="logo-dot">屏</span>屏语智校
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#prejudge">预判机制</a></li>
+        <li><a href="#modules">功能模块</a></li>
+        <li><a href="#news">校园动态</a></li>
+        <li><a href="#voice">用户口碑</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约演示</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="pill">智慧校园信息发布屏 · 2026 年度升级版</span>
+        <h1>老师迟到被学校公屏字幕<em>提前预判</em>，让每一块屏幕都先一步说话</h1>
+        <p class="lede">
+          屏语智校把课表、考勤打卡、门禁通行、有课通知与校园公屏字幕打通成一个会思考的播报网络。
+          当教师在开课前未出现在教学楼范围内，系统会在公屏与电子班牌上自动滚动提示，为班级争取三到五分钟的安静自习时间，
+          也为楼宇管理者留出从容的调度窗口。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">预约系统演示</a>
+          <a class="btn btn-ghost" href="#prejudge">了解预判机制</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>38秒</b><span>预警信息上屏平均时长</span></div>
+          <div class="stat"><b>1200+</b><span>已接入校园公屏与班牌</span></div>
+          <div class="stat"><b>99.95%</b><span>播报任务准点送达率</span></div>
+        </div>
+      </div>
+      <figure class="hero-card" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1200&q=70" alt="校园走廊电子屏正在显示老师迟到预警与公屏字幕提示">
+        <figcaption class="screen-overlay">
+          <span class="screen-tag">公屏字幕 · 实时</span>
+          <div class="screen-text">三年级⑦班 · 数学课教师预计延迟到场，请先完成课本第 42 页练习<span class="blink"></span></div>
+          <div class="screen-sub">屏语智校 · 课表联动播报 · 教学楼 B 座三层</div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 预判机制 -->
+  <section id="prejudge" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Prejudge Flow</span>
+        <h2>公屏字幕如何提前预判：四步完成从数据到提示</h2>
+        <p>
+          预判不是猜测，而是把校园里已经发生的数据重新咬合。系统不依赖人工报备，也不需要教师额外操作，
+          只要课表与考勤数据持续在线，提示就会在恰当的时间点自动出现在学生看得见的地方。
+        </p>
+      </div>
+      <div class="flow">
+        <article class="flow-item">
+          <div class="flow-num">01</div>
+          <h3>课表时钟校准</h3>
+          <p>读取教务系统节次时间，自动换算每一节课的预备铃时刻，并对节假日调休、临时换课做二次校验，保证预判起点准确无误。</p>
+        </article>
+        <article class="flow-item">
+          <div class="flow-num">02</div>
+          <h3>教师位置感知</h3>
+          <p>门禁刷卡、校门通行与办公区签到多源交叉，判断授课教师是否已进入教学楼范围，避免把外出教研误判为迟到。</p>
+        </article>
+        <article class="flow-item">
+          <div class="flow-num">03</div>
+          <h3>预告窗口生成</h3>
+          <p>在预备铃前 5 分钟建立观察窗口，一旦条件命中即刻生成待发字幕，并结合教室容量选择屏蔽或全屏浮层展示。</p>
+        </article>
+        <article class="flow-item">
+          <div class="flow-num">04</div>
+          <h3>多屏同步上屏</h3>
+          <p>走廊公屏、电子班牌与办公室调度屏同步收到提示，教师端同时推送路线引导，形成一张可见可查的校园播报网络。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 功能模块 -->
+  <section id="modules">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Modules</span>
+        <h2>按场景筛选：校园公屏字幕能做的事比想象更多</h2>
+        <p>点击标签快速筛选，或直接输入关键词检索模块名称与说明文字，筛选结果即时反馈。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="预判" aria-pressed="false">迟到预判</button>
+        <button class="tag" data-filter="播报" aria-pressed="false">字幕播报</button>
+        <button class="tag" data-filter="班牌" aria-pressed="false">电子班牌</button>
+        <button class="tag" data-filter="安全" aria-pressed="false">安全通知</button>
+        <div class="search-box">
+          <label for="kw" class="sr-only" style="position:absolute;left:-9999px">搜索模块</label>
+          <input id="kw" type="search" placeholder="搜索模块，如 考勤 / 通知" autocomplete="off">
+          <button type="button" id="searchTip">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-tags="预判 播报">
+          <img src="https://images.unsplash.com/photo-1571260899304-425eee4c7efc?auto=format&fit=crop&w=800&q=70" alt="教室门口电子班牌显示课程与迟到提醒字幕">
+          <div class="card-body">
+            <div class="chips"><span class="chip">迟到预判</span><span class="chip">课表联动</span></div>
+            <h3>迟到预判引擎</h3>
+            <p>把课表节次、教师签到与楼宇门禁合并成一条判断链，命中后在预备铃前自动生成提示字幕，减少班级无人管理的空档。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="86"><span aria-hidden="true">♡</span><span class="n">86</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="播报">
+          <img src="https://images.unsplash.com/photo-1544531586-fde5298cdd40?auto=format&fit=crop&w=800&q=70" alt="教学楼大厅中的校园信息发布屏滚动显示字幕">
+          <div class="card-body">
+            <div class="chips"><span class="chip">字幕播报</span><span class="chip">信息发布</span></div>
+            <h3>校园信息发布屏字幕</h3>
+            <p>支持横向滚屏、分区分栏与图文混排，一条字幕可同时推送到走廊屏、食堂屏与体育馆屏，字号随屏幕尺寸自动适配。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="54"><span aria-hidden="true">♡</span><span class="n">54</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="班牌 播报">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=70" alt="校园走廊电子班牌显示当日课程与教师提示">
+          <div class="card-body">
+            <div class="chips"><span class="chip">电子班牌</span><span class="chip">课程提示</span></div>
+            <h3>电子班牌课程提示</h3>
+            <p>班牌显示当节课教师、课程名称与到课状态，延迟时自动切换为提示语，学生一眼就能理解课堂节奏发生了什么变化。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="41"><span aria-hidden="true">♡</span><span class="n">41</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="安全 播报">
+          <img src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=800&q=70" alt="学生在教室中安静自习，前方屏幕显示提示信息">
+          <div class="card-body">
+            <div class="chips"><span class="chip">安全通知</span><span class="chip">紧急响应</span></div>
+            <h3>安全通知与紧急插播</h3>
+            <p>遇到天气预警、疏散演练或线路检修，管理员用一句话即可覆盖全屏，插播优先级高于常规字幕，并留痕可回溯。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="33"><span aria-hidden="true">♡</span><span class="n">33</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="预判 安全">
+          <img src="https://images.unsplash.com/photo-1519452575417-564c1401ecc0?auto=format&fit=crop&w=800&q=70" alt="图书馆与教学楼之间的校园通道，指示屏显示通行提示">
+          <div class="card-body">
+            <div class="chips"><span class="chip">路径引导</span><span class="chip">考勤联动</span></div>
+            <h3>教师路径引导屏</h3>
+            <p>当预判命中，楼宇通道屏同时点亮最短路线提示，帮助教师尽快抵达教室，也避免多节课连排时的调课混乱。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="27"><span aria-hidden="true">♡</span><span class="n">27</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="播报 班牌">
+          <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=70" alt="校园活动公告展示屏与教室环境">
+          <div class="card-body">
+            <div class="chips"><span class="chip">公告排期</span><span class="chip">家校通知</span></div>
+            <h3>公告排期与家校通知</h3>
+            <p>把临时通知、活动海报与放学时间安排统一排期，按年级分层推送，家长在校门口大屏也能看到当日变更信息。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" data-count="19"><span aria-hidden="true">♡</span><span class="n">19</span></button>
+              <button class="icon-btn save"><span aria-hidden="true">☆</span><span class="t">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的模块，换个关键词试试，或点击“全部”查看完整功能清单。</p>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Campus News</span>
+        <h2>校园播报动态：来自一线的实施记录</h2>
+        <p>三个学段的真实落地进度，记录了公屏字幕从“公告板”走向“决策提示”的过程。</p>
+      </div>
+      <div class="news-grid">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-11-28">2026-11-28</time>
+            <h3>东城实验中学：连排课预判命中率提升至 93%</h3>
+            <p>学校将期中后的走班课表导入系统，针对跨楼栋转场设置 7 分钟观察窗口，公屏字幕提前提示学生准备自习内容，任课教师反馈课堂衔接更顺。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-17">2026-11-17</time>
+            <h3>南湖小学：电子班牌增加“先读后练”字幕模板</h3>
+            <p>低年级学生对文字提示理解较慢，学校改用大字短句并配合图标，走廊屏同步显示同一句提示，减少学生反复询问班干部的情况。</p>
+          </li>
+          <li>
+            <time datetime="2026-11-05">2026-11-05</time>
+            <h3>市北职业中学：实训楼避开误报的一次配置调整</h3>
+            <p>实训教师常在车间内不带卡，学校增设车间定位点并延长观察窗口后，误报从每周 9 次降到 1 次以内，公屏字幕的可信度明显提高。</p>
+          </li>
+          <li>
+            <time datetime="2026-10-22">2026-10-22</time>
+            <h3>两所学校联合：用公屏字幕完成消防疏散演练提示</h3>
+            <p>演练中教学楼所有公屏同步转为疏散指引，字幕分层显示楼层与集合点，全程未出现画面不同步的情况。</p>
+          </li>
+        </ol>
+        <aside class="aside-card">
+          <h3>本期播报数据速览</h3>
+          <p>数据取自 2026 年 11 月接入校园的公屏字幕任务统计。</p>
+          <ul class="aside-list">
+            <li><span>预判类字幕生成</span><span>14,206 条</span></li>
+            <li><span>教师按时到堂率</span><span>98.4%</span></li>
+            <li><span>误报修正响应</span><span>平均 26 秒</span></li>
+            <li><span>紧急插播成功率</span><span>100%</span></li>
+          </ul>
+          <button class="btn btn-accent" id="copyLink">复制本页链接</button>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- 口碑 -->
+  <section id="voice">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Field Voice</span>
+        <h2>一线使用者怎么说</h2>
+        <p>系统是否好用，最终要由每天站在教室门口的人来评价。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“以前遇到临时开会，班里只能干等。现在公屏先出提示，学生知道该做什么，我赶过去的这几分钟心里踏实很多。”</p>
+          <footer><span class="avatar">李</span>李老师 · 初中数学教研组</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“班牌上的字幕比广播温和，孩子们不会被吓一跳，但信息是清楚的。我们把模板改成了与学生年龄匹配的短句。”</p>
+          <footer><span class="avatar">周</span>周老师 · 小学三年级班主任</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“教务最怕信息不同步。现在排课一改，屏幕跟着改，预判逻辑也自动重算，我们不用再单独发一遍通知。”</p>
+          <footer><span class="avatar">陈</span>陈主任 · 教务信息中心</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于公屏字幕预判的常见问题</h2>
+        <p>点击问题展开答案，内容覆盖误报控制、隐私边界与部署周期。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>系统会不会经常把正常情况误判为老师迟到？</summary>
+          <p>预判建立在多源数据交叉之上，教师外出教研、跨校区授课、车间实训等场景可单独配置豁免规则与观察窗口长度。多数学校上线两周后，误报会被压缩到每周个位数以内，并且每次误报都会在后台留下记录供规则微调。</p>
+        </details>
+        <details>
+          <summary>公屏字幕会不会给学生造成压力或标签感？</summary>
+          <p>字幕文案可自定义，建议使用中性表述，例如“本班数学课教师预计延迟到场，请先完成课本练习”，不出现教师姓名以外的评价性语言。系统也支持仅向班干部或班长端推送提示，公屏只保留学习任务说明。</p>
+        </details>
+        <details>
+          <summary>需要更换现有的电子班牌和走廊显示屏吗？</summary>
+          <p>多数主流班牌与显示屏支持标准推送协议，可直接接入。老旧设备可以加装一款轻量播报盒子完成协议转换，通常不需要整批更换，学校可以分批改造、逐层验收。</p>
+        </details>
+        <details>
+          <summary>教师位置数据的使用边界如何界定？</summary>
+          <p>系统只判断“是否进入教学楼范围”这一状态，不记录教师的连续轨迹，也不做停留时长统计。所有位置数据在本地服务器完成计算，只输出预判结果，不向屏幕展示任何个人行动细节。</p>
+        </details>
+        <details>
+          <summary>从签约到第一批公屏上线需要多久？</summary>
+          <p>单校区标准流程约 12 个工作日：前 4 天完成课表与考勤对接，中间 5 天做屏幕分组与字幕模板配置，最后 3 天进行联调与教师培训。实施期间可先用一间教室试跑，确认文案与触发逻辑后再全面推开。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="color:#ffb066">Demo</span>
+          <h2>想看看预判字幕在你学校的样子？</h2>
+          <p>填写学校名称与联系方式，我们会用你提供的课表节次做一次模拟演示，并把预判规则的边界讲清楚，包括哪些情况不该触发、哪些提示更适合由人来说。</p>
+        </div>
+        <form class="cta-form" id="demoForm" novalidate>
+          <label for="school" style="position:absolute;left:-9999px">学校名称</label>
+          <input id="school" name="school" type="text" placeholder="学校名称，例如 东城实验中学" required>
+          <label for="phone" style="position:absolute;left:-9999px">联系方式</label>
+          <input id="phone" name="phone" type="tel" placeholder="手机号或办公电话" required>
+          <button class="btn btn-accent" type="submit">提交演示申请</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="logo"><span class="logo-dot">屏</span>屏语智校</span>
+        <p>屏语智校专注校园公屏字幕与电子班牌播报，围绕老师迟到被学校公屏字幕提前预判这一典型场景，提供课表联动、误报控制与多屏同步方案。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#prejudge">迟到预判机制</a></li>
+          <li><a href="#modules">校园信息发布屏</a></li>
+          <li><a href="#modules">电子班牌播报</a></li>
+          <li><a href="#modules">安全通知插播</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">实施动态</a></li>
+          <li><a href="#voice">用户口碑</a></li>
+          <li><a href="#contact">预约演示</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="tel:4008261170">400-826-1170</a></li>
+          <li><a href="mailto:service@pingyuzhixiao.cn">service@pingyuzhixiao.cn</a></li>
+          <li>周一至周五 9:00–18:00</li>
+          <li>杭州市滨江区智慧校园产业园</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 屏语智校 · 校园公屏字幕播报系统</span>
+      <span>浙ICP备20260117号 · 内容为方案说明，具体以合同约定为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '菜单 ▴' : '菜单 ▾';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.matchMedia('(max-width:768px)').matches){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ▾';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 筛选与搜索 */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip = document.getElementById('emptyTip');
+  var kwInput = document.getElementById('kw');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (kwInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tagStr = card.getAttribute('data-tags') || '';
+      var text = (card.textContent || '').toLowerCase();
+      var okTag = (currentFilter === 'all') || tagStr.indexOf(currentFilter) !== -1;
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var visible = okTag && okKw;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  tags.forEach(function(t){
+    t.addEventListener('click', function(){
+      tags.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      t.setAttribute('aria-pressed','true');
+      currentFilter = t.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchTip').addEventListener('click', function(){
+    applyFilter();
+    var kw = kwInput.value.trim();
+    showToast(kw ? ('已按“' + kw + '”筛选模块') : '已显示全部模块');
+  });
+  kwInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var nEl = btn.querySelector('.n');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.querySelector('span[aria-hidden]').textContent = on ? '♥' : '♡';
+      nEl.textContent = on ? (base + 1) : base;
+      if(on) showToast('已点赞，感谢你的反馈');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      var t = btn.querySelector('.t');
+      var icon = btn.querySelector('span[aria-hidden]');
+      t.textContent = on ? '已收藏' : '收藏';
+      icon.textContent = on ? '★' : '☆';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 表单 */
+  var form = document.getElementById('demoForm');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var school = document.getElementById('school').value.trim();
+    var phone = document.getElementById('phone').value.trim();
+    if(!school){
+      msg.textContent = '请先填写学校名称。';
+      document.getElementById('school').focus();
+      return;
+    }
+    if(!/^[0-9+\-\s]{7,20}$/.test(phone)){
+      msg.textContent = '请填写有效的联系电话。';
+      document.getElementById('phone').focus();
+      return;
+    }
+    msg.textContent = '已收到申请，顾问将在 1 个工作日内与你确认演示时间。';
+    showToast('演示申请提交成功');
+    form.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "屏语智校",
+  "description": "校园公屏字幕与电子班牌播报系统，提供老师迟到预警、课表联动提示与校园信息发布屏方案。",
+  "url": "https://www.pingyuzhixiao.cn/",
+  "telephone": "400-826-1170",
+  "email": "service@pingyuzhixiao.cn",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江省",
+    "streetAddress": "滨江区智慧校园产业园"
+  },
+  "makesOffer": [
+    {
+      "@type": "Offer",
+      "itemOffered": {
+        "@type": "Service",
+        "name": "校园公屏字幕播报系统",
+        "description": "课表与考勤联动，实现老师迟到被学校公屏字幕提前预判、电子班牌提示与安全通知插播。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "系统会不会经常把正常情况误判为老师迟到？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "预判建立在多源数据交叉之上，外出教研、跨校区授课等场景可配置豁免规则，多数学校上线两周后误报可压缩到每周个位数以内。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "需要更换现有的电子班牌和走廊显示屏吗？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "多数主流班牌与显示屏支持标准推送协议，老旧设备可加装轻量播报盒子完成协议转换，通常无需整批更换。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "从签约到第一批公屏上线需要多久？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "单校区标准流程约 12 个工作日，包括课表考勤对接、屏幕分组与模板配置、联调与教师培训。"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
