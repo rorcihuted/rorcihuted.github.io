@@ -1,0 +1,978 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一级cs真人实战1无弹窗_CS真人战术训练模拟_无弹窗一级对战平台</title>
+<meta name="description" content="一级cs真人实战1无弹窗，专注CS真人战术训练与无弹窗一级对战体验，提供规则解析、场地配置、训练日程与装备清单，真实还原实战节奏。">
+<meta name="keywords" content="一级cs真人实战1无弹窗,CS真人实战,无弹窗对战,真人战术训练">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.yijics-real.com/">
+<meta property="og:title" content="一级cs真人实战1无弹窗_CS真人战术训练模拟_无弹窗一级对战平台">
+<meta property="og:description" content="一级cs真人实战1无弹窗，专注CS真人战术训练与无弹窗一级对战体验，提供规则解析、场地配置、训练日程与装备清单。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "一级CS真人实战1无弹窗",
+  "url": "https://www.yijics-real.com/",
+  "description": "一级cs真人实战1无弹窗专注CS真人战术训练、无弹窗一级对战与实战节奏还原，提供场地配置、训练日程与装备清单。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "email": "service@yijics-real.com"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1b3b6f;
+  --brand-2:#2f6fed;
+  --accent:#f2a03d;
+  --accent-2:#e07a1a;
+  --ink:#1e2a3a;
+  --ink-2:#4a5a72;
+  --line:#dbe4f0;
+  --bg:#f4f7fc;
+  --bg-2:#ffffff;
+  --shadow:0 10px 30px rgba(27,59,111,.10);
+  --shadow-sm:0 4px 14px rgba(27,59,111,.08);
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .5em}
+p{margin:0 0 1em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+/* ---------- 顶部提示条 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand),#27509a 60%,var(--brand-2));
+  color:#eaf2ff;
+  font-size:.85rem;
+  padding:.5rem 1rem;
+  text-align:center;
+  letter-spacing:.3px;
+}
+.topbar strong{color:#ffd79a}
+
+/* ---------- 导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:.7rem 1.1rem;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+}
+.logo{
+  font-weight:800;
+  font-size:1.12rem;
+  color:var(--brand);
+  letter-spacing:.5px;
+  display:flex;align-items:center;gap:.55rem;
+  white-space:nowrap;
+}
+.logo .dot{
+  width:12px;height:12px;border-radius:50%;
+  background:var(--accent);
+  box-shadow:0 0 0 4px rgba(242,160,61,.22);
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand);
+  color:#fff;
+  border:0;
+  border-radius:10px;
+  padding:.55rem .8rem;
+  font-size:.95rem;
+  cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+.nav-list{
+  list-style:none;
+  display:flex;
+  gap:.35rem;
+  margin:0;padding:0;
+  flex-wrap:wrap;
+  align-items:center;
+}
+.nav-list a{
+  display:block;
+  padding:.45rem .8rem;
+  border-radius:999px;
+  color:var(--ink-2);
+  font-size:.94rem;
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover{background:#eaf1ff;color:var(--brand);text-decoration:none}
+.nav-list a:active{background:var(--brand);color:#fff}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  color:#f2f7ff;
+  overflow:hidden;
+  background:
+    linear-gradient(120deg,rgba(12,28,54,.94),rgba(27,59,111,.86) 55%,rgba(47,111,237,.72)),
+    url("https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{
+  max-width:var(--maxw);
+  margin:0 auto;
+  padding:clamp(2.4rem,6vw,4.6rem) 1.1rem;
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:2rem;
+  align-items:center;
+}
+.eyebrow{
+  display:inline-block;
+  background:rgba(242,160,61,.16);
+  border:1px solid rgba(242,160,61,.5);
+  color:#ffd79a;
+  padding:.25rem .8rem;
+  border-radius:999px;
+  font-size:.8rem;
+  letter-spacing:1px;
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-size:clamp(1.6rem,4.2vw,2.9rem);
+  margin:0 0 .8rem;
+  letter-spacing:.5px;
+}
+.hero h1 span{color:#ffd79a}
+.hero-lead{
+  color:#d7e4fb;
+  font-size:clamp(.95rem,1.6vw,1.08rem);
+  max-width:38rem;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  padding:.78rem 1.4rem;
+  border-radius:999px;
+  font-weight:600;
+  font-size:.96rem;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--accent);color:#1d1508;box-shadow:0 8px 22px rgba(242,160,61,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(242,160,61,.45);text-decoration:none}
+.btn-primary:active{transform:translateY(0) scale(.98)}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#eaf2ff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.09);
+  border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);
+  padding:1.2rem 1.3rem;
+  backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1.02rem;color:#ffd79a;margin-bottom:.6rem}
+.hero-card ul{margin:0;padding-left:1.05rem;color:#dce8fb;font-size:.92rem}
+.hero-card li{margin-bottom:.35rem}
+
+/* ---------- 通用分区 ---------- */
+.section{
+  padding:clamp(2.2rem,5vw,4rem) 1.1rem;
+}
+.section.alt{background:var(--bg-2)}
+.container{max-width:var(--maxw);margin:0 auto}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,1.9rem);
+  color:var(--brand);
+  position:relative;
+  padding-left:.9rem;
+}
+.section-head h2::before{
+  content:"";position:absolute;left:0;top:.22em;bottom:.22em;
+  width:5px;border-radius:3px;background:linear-gradient(var(--accent),var(--brand-2));
+}
+.section-head p{color:var(--ink-2);margin:.4rem 0 0}
+.kicker{color:var(--accent-2);font-weight:700;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase}
+
+/* ---------- 数据条 ---------- */
+.stats{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:1rem;
+  margin-top:2rem;
+}
+.stat{
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.1rem;
+  text-align:center;
+  box-shadow:var(--shadow-sm);
+}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- 卡片网格 ---------- */
+.grid{
+  display:grid;
+  gap:1.1rem;
+  grid-template-columns:repeat(3,1fr);
+}
+.card{
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{
+  transform:translateY(-6px);
+  box-shadow:var(--shadow);
+  border-color:#bcd0f2;
+}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde7f7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--brand);margin-bottom:.4rem}
+.card-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.9rem}
+.tag{
+  display:inline-block;background:#eef3ff;color:var(--brand-2);
+  border:1px solid #d6e2fb;border-radius:999px;
+  font-size:.76rem;padding:.1rem .6rem;margin:0 .35rem .35rem 0;
+}
+.card-actions{
+  margin-top:auto;display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;
+}
+.mini-btn{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink-2);
+  border-radius:999px;
+  padding:.35rem .8rem;
+  font-size:.83rem;
+  cursor:pointer;
+  transition:all .18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand-2);background:#f3f8ff}
+.mini-btn:active{transform:scale(.96)}
+.mini-btn.liked{background:#ffeef0;border-color:#f5a9b5;color:#c62b47}
+.mini-btn.saved{background:#fff5e5;border-color:#f2c486;color:#a56615}
+.mini-btn:disabled{opacity:.55;cursor:default}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.filter-bar .chip{
+  border:1px solid var(--line);
+  background:#fff;
+  color:var(--ink-2);
+  border-radius:999px;
+  padding:.42rem 1rem;
+  font-size:.88rem;
+  cursor:pointer;
+  transition:all .18s;
+}
+.filter-bar .chip:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.filter-bar .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(27,59,111,.25)}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);
+  border-radius:999px;
+  padding:.5rem 1rem;
+  font-size:.9rem;
+  min-width:12rem;
+  outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{border-color:var(--brand-2);box-shadow:0 0 0 4px rgba(47,111,237,.14)}
+.empty-tip{
+  display:none;
+  text-align:center;
+  color:var(--ink-2);
+  background:#fff;
+  border:1px dashed var(--line);
+  border-radius:var(--radius);
+  padding:1.6rem;
+  font-size:.95rem;
+}
+.empty-tip.show{display:block}
+
+/* ---------- 双栏内容 ---------- */
+.two-col{
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:2rem;
+  align-items:start;
+}
+.panel{
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:1.3rem 1.4rem;
+  box-shadow:var(--shadow-sm);
+}
+.panel h3{color:var(--brand);font-size:1.12rem}
+.panel p,.panel li{font-size:.95rem;color:var(--ink-2)}
+.panel ul{padding-left:1.1rem;margin:0}
+.panel ul li{margin-bottom:.5rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem}
+.faq-item{
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+.faq-q{
+  width:100%;
+  text-align:left;
+  background:none;
+  border:0;
+  padding:1rem 1.1rem;
+  font-size:1rem;
+  font-weight:600;
+  color:var(--brand);
+  cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  transition:background .2s;
+}
+.faq-q:hover{background:#f2f7ff}
+.faq-q .plus{
+  flex:0 0 auto;width:24px;height:24px;border-radius:50%;
+  background:#eaf1ff;color:var(--brand-2);
+  display:grid;place-items:center;font-size:1rem;line-height:1;
+  transition:transform .25s,background .25s;
+}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);background:var(--accent);color:#241705}
+.faq-a{
+  max-height:0;overflow:hidden;
+  transition:max-height .32s ease;
+  padding:0 1.1rem;
+}
+.faq-item.open .faq-a{max-height:24rem;padding-bottom:1rem}
+.faq-a p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* ---------- 时间线 ---------- */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1rem}
+.timeline li{
+  position:relative;
+  background:var(--bg-2);
+  border:1px solid var(--line);
+  border-left:4px solid var(--brand-2);
+  border-radius:12px;
+  padding:.9rem 1.1rem;
+  box-shadow:var(--shadow-sm);
+  transition:border-color .2s,transform .2s;
+}
+.timeline li:hover{border-left-color:var(--accent);transform:translateX(3px)}
+.timeline b{display:block;color:var(--brand);font-size:.98rem}
+.timeline span{font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- CTA 条 ---------- */
+.cta-band{
+  background:linear-gradient(115deg,var(--brand),#28539e 65%,var(--brand-2));
+  color:#eef4ff;
+  border-radius:calc(var(--radius) + 4px);
+  padding:clamp(1.6rem,4vw,2.6rem);
+  display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;
+  box-shadow:var(--shadow);
+}
+.cta-band h2{color:#fff;font-size:clamp(1.2rem,2.4vw,1.7rem);margin-bottom:.35rem}
+.cta-band p{margin:0;color:#d3e1f8;font-size:.95rem;max-width:36rem}
+.cta-band .btn-primary{background:#ffd79a;color:#241705}
+.cta-band .btn-primary:hover{box-shadow:0 12px 26px rgba(255,215,154,.4)}
+
+/* ---------- 页脚 ---------- */
+.site-footer{
+  background:#12233c;color:#c3d2e8;padding:2.4rem 1.1rem 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  max-width:var(--maxw);margin:0 auto;
+  display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#9fc0f0}
+.site-footer a:hover{color:#ffd79a;text-decoration:none}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.42rem}
+.footer-bottom{
+  max-width:var(--maxw);margin:1.6rem auto 0;
+  border-top:1px solid rgba(255,255,255,.12);
+  padding-top:1rem;font-size:.82rem;color:#8ba3c2;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+
+/* ---------- Toast / 弹窗 ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#12233c;color:#f2f7ff;
+  padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  box-shadow:0 12px 30px rgba(12,30,55,.35);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,22,42,.55);
+  display:none;align-items:center;justify-content:center;padding:1.2rem;z-index:220;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;
+  padding:1.4rem 1.5rem;box-shadow:0 24px 60px rgba(10,22,42,.35);
+  max-height:85vh;overflow:auto;
+}
+.modal h3{color:var(--brand);font-size:1.15rem}
+.modal p,.modal li{font-size:.93rem;color:var(--ink-2)}
+.modal .close-row{display:flex;justify-content:flex-end;gap:.6rem;margin-top:1rem}
+
+.back-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;z-index:150;
+  width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,background .2s;
+}
+.back-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.back-top:hover{background:var(--brand-2)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .two-col{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15.5px}
+  .nav-toggle{display:block}
+  .nav-list{
+    display:none;
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;gap:0;
+    padding:.5rem .8rem 1rem;
+    box-shadow:0 16px 30px rgba(27,59,111,.14);
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.7rem .9rem;border-radius:10px}
+  .nav-wrap{position:relative}
+  .grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0;width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1;justify-content:center}
+  .cta-band{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">一级cs真人实战1无弹窗 · 无弹窗直连对战 · 2026 季度训练日程已开放 <strong>免费试场名额</strong></div>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot"></span>一级cs真人实战1无弹窗</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#overview">实战概览</a></li>
+        <li><a href="#modes">训练科目</a></li>
+        <li><a href="#schedule">日程安排</a></li>
+        <li><a href="#gear">装备清单</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="top">
+    <div class="hero-inner">
+      <div>
+        <span class="eyebrow">CS REAL COMBAT · LEVEL 1</span>
+        <h1>一级cs真人实战1无弹窗<br><span>把竞技节奏搬进真实场地</span></h1>
+        <p class="hero-lead">
+          一级cs真人实战1无弹窗是一套面向新手与进阶玩家的真人战术训练方案：全程无弹窗干扰、无跳转等待，入场即进入实战节奏。
+          我们以竞技地图逻辑重建场地，用真人对抗还原报点、卡位、残局处理与团队配合，让每一次进圈都对应真实战术决策。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#modes">查看训练科目</a>
+          <a class="btn btn-ghost" href="#schedule">预约本季日程</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="实战要点速览">
+        <h2>本季实战要点</h2>
+        <ul>
+          <li>无弹窗直连：入场零广告跳转，节奏不中断</li>
+          <li>一级实战规则：回合制、经济系统、残局判定</li>
+          <li>真人对抗：每场 6v6，含指挥与双人卡点分工</li>
+          <li>复盘机制：场后 15 分钟战术回放与数据点评</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section alt" id="overview">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">OVERVIEW</span>
+        <h2>一级 CS 真人实战，为什么强调“无弹窗”</h2>
+        <p>节奏，是真人实战最昂贵的资源。一级cs真人实战1无弹窗把干扰降到最低，把时间留给战术执行。</p>
+      </div>
+      <p>
+        在一级cs真人实战1无弹窗的训练体系里，“无弹窗”不是一句口号，而是场地流程标准：从签到、发装、热身到正式对抗，
+        全程没有多余的页面跳转、没有强制弹层打断、没有冗长的二次确认。玩家抵达后 8 分钟内进入第一回合，
+        所有提示以场地广播与腕带灯号呈现，视觉信息保持简洁统一。
+      </p>
+      <p>
+        真人实战与线上对局最大的差别在于信息延迟。线上靠语音与屏幕，真人靠视野与听觉。一级cs真人实战1无弹窗的场地按竞技地图的双向通道、
+        高低差与掩体密度进行重建，保留“绕后—卡点—清点—残局”的完整链路，让新手在第一次上场就能理解什么叫“先看再动、先报再打”。
+      </p>
+      <div class="stats">
+        <div class="stat"><b>12</b><span>训练科目模块</span></div>
+        <div class="stat"><b>6v6</b><span>标准对抗规模</span></div>
+        <div class="stat"><b>0</b><span>弹窗与强制跳转</span></div>
+        <div class="stat"><b>15min</b><span>场后复盘时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="modes">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">TRAINING MODULES</span>
+        <h2>训练科目与筛选</h2>
+        <p>按目标选择科目，点击标签筛选，或直接输入关键词检索。所有科目均采用一级cs真人实战1无弹窗同一套流程标准。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="科目筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="基础">基础</button>
+        <button class="chip" data-filter="战术">战术</button>
+        <button class="chip" data-filter="残局">残局</button>
+        <button class="chip" data-filter="团队">团队</button>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="搜索科目，如“残局”" aria-label="搜索训练科目">
+        </div>
+      </div>
+
+      <div class="grid" id="modeGrid">
+        <article class="card" data-cat="基础" data-key="基础 枪感 呼吸 站姿 控枪">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1595590424283-b8f17842773f?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗基础科目：新兵站姿与控枪训练现场"></div>
+          <div class="card-body">
+            <h3>第一课·站姿与控枪</h3>
+            <p>从持械姿势、呼吸节奏到短点射控制，建立稳定的第一枪。适合零基础玩家在半天内形成肌肉记忆。</p>
+            <div><span class="tag">基础</span><span class="tag">4学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="36">👍 点赞 <b>36</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="战术" data-key="战术 报点 卡位 清点 交叉火力">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1511882150382-421056c89033?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗战术科目：三人交叉火力与卡位配合演示"></div>
+          <div class="card-body">
+            <h3>第二课·报道与交叉火力</h3>
+            <p>三人小组的站位与报点口令训练，明确谁先看、谁补位、谁封退路，把模糊的“有人”变成可执行的信息。</p>
+            <div><span class="tag">战术</span><span class="tag">6学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="41">👍 点赞 <b>41</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="残局" data-key="残局 1v1 1v2 时间管理 心理">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470224114660-3f6686c562eb?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗残局科目：单人面对多目标的时间管理训练"></div>
+          <div class="card-body">
+            <h3>第三课·1vN 残局处理</h3>
+            <p>围绕时间、位置与信息三位一体展开，训练“先立住、再分段、后收口”的残局思维，减少无谓冲点。</p>
+            <div><span class="tag">残局</span><span class="tag">5学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="28">👍 点赞 <b>28</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="团队" data-key="团队 经济 指挥 回合 节奏">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1542751110-97427bbecf20?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗团队科目：指挥与回合节奏的团队协作场景"></div>
+          <div class="card-body">
+            <h3>第四课·回合经济与指挥</h3>
+            <p>用简化经济模型决定“打强起还是存枪”，让每回合的资源分配成为可讨论的战术选择，而非随机决定。</p>
+            <div><span class="tag">团队</span><span class="tag">6学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="33">👍 点赞 <b>33</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="基础" data-key="基础 移动 听觉 视野 清角">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗基础科目：掩体清角与听觉判断训练现场"></div>
+          <div class="card-body">
+            <h3>第五课·清角与听觉判断</h3>
+            <p>练习贴墙清角、听脚步与判断来向，把“感觉有人”升级为“知道从哪来”，减少被绕后的失误。</p>
+            <div><span class="tag">基础</span><span class="tag">4学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="24">👍 点赞 <b>24</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="战术" data-key="战术 下包 拆包 时间窗 假动作">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=800&q=70" alt="一级cs真人实战1无弹窗战术科目：下包与时间窗争夺的对抗演练"></div>
+          <div class="card-body">
+            <h3>第六课·下包与时间窗</h3>
+            <p>以倒计时驱动决策，训练真假动作与时间窗抢夺，理解“留住时间比拿下一枪更重要”的实战逻辑。</p>
+            <div><span class="tag">战术</span><span class="tag">5学时</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="19">👍 点赞 <b>19</b></button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-tip" id="emptyTip">没有匹配的科目，换个关键词试试，例如“残局”“团队”“清角”。</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="schedule">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">SCHEDULE</span>
+        <h2>2026 冬季季度日程</h2>
+        <p>一级cs真人实战1无弹窗每周固定开四场，滚动开班，提前 48 小时可改期。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <ul class="timeline">
+            <li><b>周一 / 周四 19:00 · 夜场强化</b><span>低光照条件下的听声与卡点，适合有基础的进阶玩家，单场 2.5 小时。</span></li>
+            <li><b>周六 09:30 · 新手首战日</b><span>零基础专场，含装备讲解、安全规范与两场完整回合对抗，全程无弹窗流程引导。</span></li>
+            <li><b>周六 14:30 · 团队协作场</b><span>固定 6v6 编组，重点训练指挥调用与残局收口，场后附战术复盘。</span></li>
+            <li><b>周日 10:00 · 残局专练</b><span>1v1、1v2 循环对练，每轮结束即时点评，强化时间管理与心理稳定。</span></li>
+          </ul>
+        </div>
+        <aside class="panel">
+          <h3>场地与流程说明</h3>
+          <p>单场人数上限 24 人，分 4 组轮转，保证每人都能完整经历攻防两侧。场地内设有休息区、补水点与更衣间，入场后按腕带灯号进入对应区域。</p>
+          <ul>
+            <li>提前 15 分钟到场，完成安全须知与装备检查</li>
+            <li>全程佩戴护目与面部防护，禁止私自取下</li>
+            <li>场间 10 分钟休息，供补水与战术沟通</li>
+            <li>结束统一复盘，含个人数据卡与改进建议</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="gear">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">EQUIPMENT</span>
+        <h2>装备清单与场地配置</h2>
+        <p>装备统一由场地提供并每日检测，一级cs真人实战1无弹窗对器材状态实行进场必检。</p>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>个人装备（场地提供）</h3>
+          <p>防护面罩、护目镜、护齿、战术背心、感应发射器与弹匣均为场地标准配发，玩家无需自备。发射器每日校准，感应区每周检修，确保命中判定清晰稳定。</p>
+          <p>更衣与储物免费开放，建议自备运动内衣、长裤与防滑鞋。冬季夜场地面温度较低，可加穿一层薄绒内衣，避免大幅动作受限。</p>
+        </div>
+        <div class="panel">
+          <h3>场地配置要点</h3>
+          <ul>
+            <li><b>双通道结构：</b>主路与侧路并行，保留绕后与反包的空间</li>
+            <li><b>高低差设计：</b>平台与坡道交替，训练视野控制与身位选择</li>
+            <li><b>掩体密度：</b>按 3 米间隔布置，保证推进节奏不拖沓</li>
+            <li><b>区域照明：</b>夜场可切换暖冷两套灯效，辅助识别敌我方向</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于一级cs真人实战1无弹窗，新手最常问的六个问题，点击展开查看。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“无弹窗”具体指什么？<span class="plus">+</span></button>
+          <div class="faq-a"><p>指整个入场与对抗流程没有强制弹层、没有广告跳转、没有重复确认。所有提示通过场地广播与腕带灯号传达，玩家到点即可上场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没玩过 CS，能直接来吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。周六上午的新手首战日专为零基础设计，先讲安全规范与基础动作，再进入两场完整对抗，全程有教练随场提醒。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一级实战的规则和普通娱乐场有什么区别？<span class="plus">+</span></button>
+          <div class="faq-a"><p>一级实战采用回合制与经济简化模型，包含明确的下包、拆包与残局判定，强调信息传递与时间管理，而不是单纯的击中数量。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一场大概多久，能中途退出吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>单场约 2.5 小时，含热身、分组、对抗与复盘。中途可退至休息区，但为不影响同组节奏，建议完整参与整场。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以包场或团体预约吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>支持团体预约，10 人以上可指定时段与科目方向，教练会按团队水平调整对抗强度与复盘重点，提前一周沟通即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">安全方面有哪些保障？<span class="plus">+</span></button>
+          <div class="faq-a"><p>全程强制护目与面部防护，每个回合间隙检查装备状态；场内有专人巡场，出现不适可随时举手示意，即时暂停。</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" style="margin-top:2.2rem">
+        <div>
+          <h2>准备好进入一级 CS 真人实战了吗？</h2>
+          <p>选择场次，带上运动鞋，其余交给我们。无弹窗、无干扰，只留对抗本身。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" id="copyBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="shareBtn" style="border-color:rgba(255,255,255,.55);color:#eaf2ff">分享给队友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div>
+      <h3>一级cs真人实战1无弹窗</h3>
+      <p style="font-size:.9rem;color:#a9bedb">专注 CS 真人战术训练与一级无弹窗对战体验，重建竞技地图逻辑，让每一回合都具备可复盘的战术价值。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <ul>
+        <li><a href="#overview">实战概览</a></li>
+        <li><a href="#modes">训练科目</a></li>
+        <li><a href="#schedule">日程安排</a></li>
+        <li><a href="#gear">装备清单</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>科目方向</h3>
+      <ul>
+        <li>基础控枪与清角</li>
+        <li>报道与交叉火力</li>
+        <li>1vN 残局处理</li>
+        <li>回合经济与指挥</li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系与预约</h3>
+      <ul>
+        <li>邮箱：service@yijics-real.com</li>
+        <li>时段：周二至周日 09:00–22:00</li>
+        <li>团体预约：提前一周沟通</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 一级cs真人实战1无弹窗 · 保留所有权利</span>
+    <span>页面更新于 2026/12/24</span>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">分享提示</h3>
+    <p id="modalBody">把链接发给队友，一起组队上场。复制成功后可直接粘贴到聊天窗口。</p>
+    <div class="close-row">
+      <button class="mini-btn" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.filter-bar .chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#modeGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var key = (card.getAttribute('data-key') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var catOk = (currentCat === 'all') || (cat === currentCat);
+      var qOk = !q || key.indexOf(q) > -1 || text.indexOf(q) > -1;
+      var show = catOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(btn.getAttribute('data-count'),10);
+      if(btn.classList.contains('liked')){
+        n = n - 1;
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue = '👍 点赞 ';
+      } else {
+        n = n + 1;
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue = '❤ 已赞 ';
+      }
+      btn.setAttribute('data-count', n);
+      b.textContent = n;
+    });
+  });
+
+  /* 收藏切换 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏，稍后可在个人列表查看' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示弹窗 */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask){ modalMask.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modalMask.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
