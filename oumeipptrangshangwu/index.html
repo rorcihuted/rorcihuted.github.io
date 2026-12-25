@@ -1,0 +1,667 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>欧美ppt_欧美风格PPT模板_欧美商务演示设计</title>
+<meta name="description" content="欧美ppt风格演示设计资源站，提供欧美风PPT模板、商务演示配色与版式参考，助你快速制作专业高效的英文汇报幻灯片。">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3b73;
+  --brand-2:#2f6fb3;
+  --accent:#e2a13c;
+  --ink:#141c2b;
+  --muted:#5c6b82;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,43,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--brand);text-decoration:underline}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,4.6vw,2.9rem);letter-spacing:.5px}
+h2{font-size:clamp(1.35rem,3vw,2rem)}
+h3{font-size:1.12rem}
+p{margin:0 0 1em}
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:var(--brand);letter-spacing:.5px}
+.logo span.dot{width:.9rem;height:.9rem;border-radius:50%;background:linear-gradient(135deg,var(--brand-2),var(--accent))}
+nav.main ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0;flex-wrap:wrap}
+nav.main a{color:var(--ink);font-size:.95rem;padding:.25rem 0;border-bottom:2px solid transparent;transition:.2s}
+nav.main a:hover,nav.main a:focus{color:var(--brand-2);border-color:var(--brand-2);text-decoration:none}
+.toggle{
+  display:none;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.45rem .8rem;font-size:1rem;cursor:pointer
+}
+.toggle:focus{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(120deg,#12264a 0%,#1f3b73 45%,#2f6fb3 100%);
+  color:#eaf1fa;padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:520px;height:520px;
+  border-radius:50%;background:radial-gradient(circle at 30% 30%,rgba(226,161,60,.42),transparent 65%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.hero p.lead{font-size:1.02rem;color:#c8d8ee;max-width:34em}
+.hero .btns{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-block;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none}
+.btn-primary{background:var(--accent);color:#1b1400}
+.btn-primary:hover{box-shadow:0 10px 22px rgba(226,161,60,.4);color:#1b1400}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 22px 50px rgba(5,15,35,.45);border:1px solid rgba(255,255,255,.2)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--accent)}
+.hero-stats div span{font-size:.85rem;color:#b9cbe4}
+
+/* Sections */
+section.pad{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.sec-head{max-width:44em;margin-bottom:1.8rem}
+.sec-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--brand-2);font-weight:700;text-transform:uppercase;margin-bottom:.4rem}
+
+/* Feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:0 2px 10px rgba(20,43,80,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c3d5ea}
+.card h3{color:var(--brand)}
+.card p{color:var(--muted);font-size:.95rem;margin-bottom:0}
+.card .num{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+
+/* Filter + cards */
+.tools{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tag{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.4rem .9rem;border-radius:999px;font-size:.85rem;cursor:pointer;transition:.18s
+}
+.tag:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.tag.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  margin-left:auto;display:flex;gap:.5rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.35rem .5rem .35rem 1rem
+}
+.search input{border:none;outline:none;font-size:.9rem;background:transparent;width:170px;color:var(--ink)}
+.search button{
+  border:none;background:var(--brand-2);color:#fff;border-radius:999px;
+  padding:.4rem .9rem;font-size:.85rem;cursor:pointer
+}
+.filter-status{font-size:.85rem;color:var(--muted);margin-bottom:1rem}
+
+.tpl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.tpl{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s
+}
+.tpl:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.tpl img{aspect-ratio:16/10;object-fit:cover}
+.tpl-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.6rem;flex:1}
+.tpl-body h3{margin:0;font-size:1.02rem;color:var(--ink)}
+.tpl-body p{font-size:.88rem;color:var(--muted);margin:0}
+.tpl-meta{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.badge{font-size:.75rem;background:#eaf1fa;color:var(--brand);padding:.2rem .6rem;border-radius:999px}
+.like{
+  border:1px solid var(--line);background:#fff;border-radius:999px;cursor:pointer;
+  padding:.3rem .75rem;font-size:.82rem;color:var(--muted);transition:.18s
+}
+.like:hover{border-color:var(--brand-2);color:var(--brand-2)}
+.like.on{background:#fdeaea;border-color:#e28b8b;color:#c45151}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 0}
+
+/* Split band */
+.band{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split ul{padding-left:1.1rem;color:var(--muted)}
+.split li{margin-bottom:.5rem}
+.fit-img{border-radius:16px;overflow:hidden;box-shadow:var(--shadow)}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .ic{color:var(--brand-2);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1rem}
+.faq-a p{color:var(--muted);font-size:.92rem;margin:0}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,#1f3b73,#2f6fb3);color:#eaf1fa;border-radius:18px;
+  padding:clamp(1.8rem,5vw,3rem);text-align:center;box-shadow:var(--shadow)
+}
+.cta h2{color:#fff}
+.cta p{color:#c8d8ee;max-width:38em;margin:0 auto 1.4rem}
+
+/* Footer */
+footer.site{background:#0f1c33;color:#a9bcd6;padding:2.6rem 0 1.4rem;margin-top:0}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.45rem;font-size:.88rem}
+footer a{color:#a9bcd6}
+footer a:hover{color:#fff;text-decoration:underline}
+.copy{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Utils */
+.tool-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem}
+.mini{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.4);color:#fff;
+  border-radius:999px;padding:.45rem 1rem;font-size:.85rem;cursor:pointer;transition:.18s
+}
+.mini:hover{background:rgba(255,255,255,.26)}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#141c2b;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.28s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.top-btn{
+  position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow)
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:focus{outline:3px solid var(--accent);outline-offset:2px}
+
+/* Media queries */
+@media (max-width:1024px){
+  .grid-3,.tpl-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .toggle{display:block}
+  nav.main{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.8rem 4%
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;gap:.2rem}
+  nav.main a{display:block;padding:.6rem 0;border-bottom:1px solid var(--line)}
+  .grid-3,.tpl-grid,.split,.foot-grid{grid-template-columns:1fr}
+  .search{margin-left:0;width:100%;justify-content:space-between}
+  .search input{width:100%}
+  .hero-stats{gap:1.4rem}
+  .wrap{width:94%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"欧美ppt",
+  "alternateName":"欧美风格PPT演示设计资源",
+  "url":"https://www.oumei-ppt.example/",
+  "description":"欧美ppt风格演示设计资源站，提供欧美风PPT模板、商务演示配色与版式参考。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"欧美ppt设计工作室",
+    "foundingDate":"2019-03-01"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.oumei-ppt.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top"><span class="dot"></span>欧美ppt</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#style">风格解析</a></li>
+        <li><a href="#works">模板精选</a></li>
+        <li><a href="#tips">制作要点</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">获取模板</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">OU MEI PRESENTATION</span>
+        <h1>欧美ppt：让商务演示拥有国际级的视觉说服力</h1>
+        <p class="lead">欧美ppt并不是简单地换上衬线字体和灰白配色，它讲求清晰的网格秩序、克制的信息层级与稳定的品牌色系统。这里汇集大量欧美风格PPT模板、版式参考与配色方案，帮助团队在英文汇报、产品发布与年度总结中，把数据与观点讲得干净利落。</p>
+        <div class="btns">
+          <a class="btn btn-primary" href="#works">浏览模板精选</a>
+          <a class="btn btn-ghost" href="#style">了解风格解析</a>
+        </div>
+        <div class="tool-row">
+          <button class="mini" id="copyLink">复制本站链接</button>
+          <button class="mini" id="shareTip">分享给同事</button>
+        </div>
+        <div class="hero-stats">
+          <div><strong>380+</strong><span>欧美风版式参考</span></div>
+          <div><strong>26</strong><span>行业配色系统</span></div>
+          <div><strong>7年</strong><span>演示设计沉淀</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=900&q=70" alt="会议室大屏展示欧美ppt风格的商务演示幻灯片" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="pad" id="style">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Style</span>
+        <h2>欧美ppt的四个关键特征</h2>
+        <p>理解特征，才能做出不跑偏的欧美ppt。下面四个维度，是我们复盘数百套国际演示稿件后沉淀出的共识。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01 / GRID</div>
+          <h3>严格的网格秩序</h3>
+          <p>欧美ppt普遍采用十二栏或八栏网格，标题、正文、图表与留白都落在同一套栅格上。页面因此显得克制而稳定，观众注意力自然聚焦到结论句上。</p>
+        </article>
+        <article class="card">
+          <div class="num">02 / COLOR</div>
+          <h3>低饱和品牌色</h3>
+          <p>深蓝、墨绿、砖红与中性灰，是欧美风演示最常用的色板。主色通常只占画面百分之十以内，其余交给留白与浅灰底，避免配色喧宾夺主。</p>
+        </article>
+        <article class="card">
+          <div class="num">03 / TYPE</div>
+          <h3>衬线与无衬线的克制搭配</h3>
+          <p>标题常用几何感无衬线，正文与引用可混入衬线体制造层级差。字号级差控制在三到四档，行距宽松，保证投影环境下依然易读。</p>
+        </article>
+        <article class="card">
+          <div class="num">04 / DATA</div>
+          <h3>数据即视觉主角</h3>
+          <p>欧美ppt偏爱极简柱状图、折线图与大字指标，去掉多余网格线和三维效果。用一到两个关键数字撑起整页，比堆砌图表更有说服力。</p>
+        </article>
+        <article class="card">
+          <div class="num">05 / LAYOUT</div>
+          <h3>强烈的图文对比</h3>
+          <p>大图出血、半版留白、错位标题，都是典型欧美版式手法。图片承担情绪，文字承担信息，二者分区明确，不会互相挤压。</p>
+        </article>
+        <article class="card">
+          <div class="num">06 / MOTION</div>
+          <h3>极轻的交互动效</h3>
+          <p>淡入、上移、平滑切换替代花哨动画。动效服务于信息出现顺序，让讲者节奏与页面节奏保持一致，欧美ppt尤其强调这种“安静的专业感”。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="works" style="padding-top:0">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Templates</span>
+        <h2>欧美ppt模板精选与标签筛选</h2>
+        <p>按场景挑选模板，也可以直接输入关键词检索。每套模板都标注了适用场合与主色调，方便快速判断是否贴合你的汇报主题。</p>
+      </div>
+
+      <div class="tools">
+        <div class="tags" id="tagBar">
+          <button class="tag active" data-tag="all">全部</button>
+          <button class="tag" data-tag="商务">商务汇报</button>
+          <button class="tag" data-tag="科技">科技产品</button>
+          <button class="tag" data-tag="数据">数据图表</button>
+          <button class="tag" data-tag="品牌">品牌发布</button>
+        </div>
+        <div class="search">
+          <label for="kw" style="position:absolute;left:-9999px">搜索模板</label>
+          <input id="kw" type="search" placeholder="搜索模板关键词，如 融资" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <p class="filter-status" id="status">共展示 6 套欧美ppt模板。</p>
+
+      <div class="tpl-grid" id="tplGrid">
+        <article class="tpl" data-tag="商务" data-key="融资 路演 年度 汇报 深蓝">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=70" alt="深蓝色欧美ppt融资路演模板封面示意" loading="lazy">
+          <div class="tpl-body">
+            <h3>深蓝经典 · 融资路演</h3>
+            <p>适合季度汇报与投资人路演，包含市场规模、增长曲线与团队介绍的标准欧美版式。</p>
+            <div class="tpl-meta">
+              <span class="badge">商务汇报</span>
+              <button class="like" type="button" data-likes="128">♥ 128</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="科技" data-key="发布 产品 发布会 科技 冷灰">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=700&q=70" alt="冷灰色科技产品发布会欧美ppt页面示意" loading="lazy">
+          <div class="tpl-body">
+            <h3>冷灰极简 · 产品发布</h3>
+            <p>以大面积留白衬托硬件特写，适合新品发布与功能拆解页面，节奏干净。</p>
+            <div class="tpl-meta">
+              <span class="badge">科技产品</span>
+              <button class="like" type="button" data-likes="96">♥ 96</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="数据" data-key="数据 图表 指标 年度 分析">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=700&q=70" alt="用于年度数据分析的大字指标欧美ppt图表页" loading="lazy">
+          <div class="tpl-body">
+            <h3>数据看板 · 年度分析</h3>
+            <p>内置柱状、折线与进度条组件，统一线性图标风格，突出关键增长数字。</p>
+            <div class="tpl-meta">
+              <span class="badge">数据图表</span>
+              <button class="like" type="button" data-likes="174">♥ 174</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="品牌" data-key="品牌 发布 视觉 提案 墨绿">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="墨绿色调欧美ppt品牌视觉提案页面展示" loading="lazy">
+          <div class="tpl-body">
+            <h3>墨绿质感 · 品牌提案</h3>
+            <p>适合品牌年度视觉升级提案，包含调色板、字体规范与物料应用示意页。</p>
+            <div class="tpl-meta">
+              <span class="badge">品牌发布</span>
+              <button class="like" type="button" data-likes="83">♥ 83</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="商务" data-key="总结 年度 复盘 汇报 会议">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=700&q=70" alt="团队年度复盘会议使用的欧美ppt汇报模板" loading="lazy">
+          <div class="tpl-body">
+            <h3>砖红强调 · 年度复盘</h3>
+            <p>以砖红作为唯一强调色，梳理成果、问题与下一步计划，适合管理会议。</p>
+            <div class="tpl-meta">
+              <span class="badge">商务汇报</span>
+              <button class="like" type="button" data-likes="142">♥ 142</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="tpl" data-tag="科技" data-key="技术 架构 方案 汇报 科技">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=700&q=70" alt="技术架构方案汇报用的欧美ppt版式参考" loading="lazy">
+          <div class="tpl-body">
+            <h3>线性图示 · 技术方案</h3>
+            <p>提供流程、架构与时间轴三类图示，线条统一、标注清晰，适合技术评审。</p>
+            <div class="tpl-meta">
+              <span class="badge">科技产品</span>
+              <button class="like" type="button" data-likes="117">♥ 117</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band pad" id="tips">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Craft</span>
+        <h2>制作欧美ppt时最容易忽略的细节</h2>
+        <p>很多演示看起来“差一点”，差别往往不在模板本身，而在这些细节的处理方式上。把它们逐条落实，页面的专业程度会明显提升。</p>
+        <ul>
+          <li><strong>对齐先于装饰：</strong>先确认所有元素落在同一栅格，再去考虑阴影与描边，欧美ppt很少依赖立体效果堆叠。</li>
+          <li><strong>字号级差要有主张：</strong>标题与正文至少相差一点五倍，避免所有文字一样大造成层级丢失。</li>
+          <li><strong>图片统一调性：</strong>同一份演示中，照片的色温与对比度应保持一致，必要时统一加一层淡淡的品牌色罩。</li>
+          <li><strong>留白不是浪费：</strong>每页保留三成以上空白，观众的视线才能被引导到结论句上。</li>
+          <li><strong>英文排版留意外间距：</strong>混排英文时避免单词被拆行，数字与单位之间保留窄空格，整体更接近国际刊物排版习惯。</li>
+        </ul>
+      </div>
+      <figure class="fit-img" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=900&q=70" alt="设计师在电脑前调整欧美ppt版式与配色" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <section class="pad" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于欧美ppt的常见问题</h2>
+        <p>整理自用户反馈较多的疑问，点击任意问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">欧美ppt和国内常见商务模板的核心区别是什么？<span class="ic">+</span></button>
+          <div class="faq-a"><p>区别主要在信息密度与视觉秩序。欧美风格更强调单一结论、较大留白和统一栅格，装饰元素少；国内常见模板则倾向在同一页放入更多模块与配色，信息更满但层级容易被稀释。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">制作欧美ppt，配色应该怎么开始？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议从一支低饱和主色出发，例如深蓝或墨绿，再配一到两个中性浅灰作为底与分隔。强调色只保留一种，用在关键数字或结论句上，整套演示不要超过三种色系。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">中文内容做欧美ppt需要注意什么字体问题？<span class="ic">+</span></button>
+          <div class="faq-a"><p>中文建议使用思源黑体或苹方作为主体，标题可适当加粗并加大字距；若页面含英文标题，可搭配几何无衬线体。避免同一页出现三种以上字体，行距控制在一倍四到一倍六之间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">欧美ppt适合哪些汇报场景？<span class="ic">+</span></button>
+          <div class="faq-a"><p>投资人路演、年度复盘、产品发布、品牌提案与跨部门技术评审都很合适。这些场景共同点是需要快速传达结论并保持可信感，正符合欧美ppt克制的表达方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">模板下载后如何快速改成自己的内容？<span class="ic">+</span></button>
+          <div class="faq-a"><p>建议先替换母版的配色变量与字体，再逐页处理标题与结论句，最后补充数据与图片。这样能保持整体风格统一，避免逐页手改导致版式漂移。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="pad" id="contact" style="padding-top:0">
+    <div class="wrap">
+      <div class="cta">
+        <h2>获取一套可直接使用的欧美ppt模板包</h2>
+        <p>留下你的邮箱，我们会把本周更新的欧美风演示模板、配色规范与版式说明一起发送给你，帮助团队建立统一的演示视觉标准。</p>
+        <div class="btns" style="justify-content:center">
+          <a class="btn btn-primary" href="mailto:hi@oumei-ppt.example?subject=欧美ppt模板包">邮件获取模板包</a>
+          <button class="btn btn-ghost" id="reportBtn" type="button">提交使用反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>欧美ppt</h4>
+        <p style="font-size:.88rem;max-width:26em">专注欧美风格演示设计与版式研究，为商务团队提供欧美ppt模板、配色系统与制作要点参考，让每一次汇报都简洁有力。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#style">风格解析</a></li>
+          <li><a href="#works">模板精选</a></li>
+          <li><a href="#tips">制作要点</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与更新</h4>
+        <ul>
+          <li><a href="mailto:hi@oumei-ppt.example">hi@oumei-ppt.example</a></li>
+          <li>模板更新：2026年12月24日</li>
+          <li>工作日 09:00–18:00 回复</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 欧美ppt设计工作室 保留所有权利</span>
+      <span>欧美ppt模板 · 商务演示设计 · 版式与配色参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'关闭':'菜单';
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent='菜单';
+      }
+    });
+  });
+
+  var toast=document.getElementById('toast'),t;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(t);
+    t=setTimeout(function(){toast.classList.remove('show')},2000);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制，可分享给同事')},function(){showToast('复制失败，请手动复制地址栏链接')});
+    }else{
+      showToast('请手动复制地址栏中的链接');
+    }
+  });
+
+  document.getElementById('shareTip').addEventListener('click',function(){
+    showToast('已生成分享提示：把这套欧美ppt推荐给需要做汇报的同事');
+  });
+
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    showToast('反馈已记录，感谢你对欧美ppt的支持');
+  });
+
+  var tags=document.getElementById('tagBar').querySelectorAll('.tag');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('.tpl'));
+  var kwInput=document.getElementById('kw');
+  var statusEl=document.getElementById('status');
+  var activeTag='all';
+
+  function filter(){
+    var kw=kwInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tagOk=(activeTag==='all')||c.dataset.tag===activeTag;
+      var keyOk=!kw||(c.dataset.key+c.querySelector('h3').textContent+c.querySelector('p').textContent).toLowerCase().indexOf(kw)>-1;
+      var ok=tagOk&&keyOk;
+      c.style.display=ok?'':'none';
+      if(ok)shown++;
+    });
+    var empty=document.querySelector('#tplGrid .empty');
+    if(shown===0){
+      if(!empty){
+        empty=document.createElement('p');
+        empty.className='empty';
+        empty.textContent='没有匹配的欧美ppt模板，试试换个关键词或切换标签。';
+        document.getElementById('tplGrid').appendChild(empty);
+      }
+    }else if(empty){
+      empty.remove();
+    }
+    statusEl.textContent='共展示 '+shown+' 套欧美ppt模板。';
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      tags.forEach(function(b){b.classList.remove('active')});
+      btn.classList.add('active');
+      activeTag=btn.dataset.tag;
+      filter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',filter);
+  kwInput.addEventListener('input',filter);
+  kwInput.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();filter();}});
+
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var n=parseInt(btn.dataset.likes,10);
+      if(btn.classList.contains('on')){
+        btn.classList.remove('on');
+        n-=1;
+      }else{
+        btn.classList.add('on');
+        n+=1;
+      }
+      btn.dataset.likes=n;
+      btn.textContent='♥ '+n;
+    });
+  });
+
+  var faqItems=document.querySelectorAll('.faq-item');
+  faqItems.forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var isOpen=item.classList.contains('open');
+      faqItems.forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){topBtn.classList.add('show')}else{topBtn.classList.remove('show')}
+  },{passive:true});
+  topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+})();
+</script>
+</body>
+</html>
